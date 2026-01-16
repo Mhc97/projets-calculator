@@ -1,0 +1,19 @@
+function add(a, b) {
+    return a + b;
+}
+function subsctract(a, b) {
+    return a - b;
+}
+function multiply(a, b) {
+    return a * b;
+}
+function divide(a, b) {
+    if (b === 0) {
+        return "Erreur: division par zéro";
+    }
+    return a / b;
+}
+function modulo(a, b) {
+    return a % b;
+}
+
